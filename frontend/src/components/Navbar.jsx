@@ -1,12 +1,13 @@
+import { Link } from "react-router-dom";
 import Logo from "./Logo";
 
 function Navbar() {
   return (
     <header className="navbar">
       <div className="nav-container">
-        <a href="#home" className="logo-link">
+        <Link to="/" className="logo-link">
           <Logo />
-        </a>
+        </Link>
 
         <nav className="nav-links">
           <a href="#home" className="active">
@@ -18,13 +19,13 @@ function Navbar() {
         </nav>
 
         <div className="nav-actions">
-          <button className="login-btn" disabled>
+          <Link to="/login" className="login-btn">
             Login
-          </button>
+          </Link>
 
-          <button className="register-btn" disabled>
+          <Link to="/register" className="register-btn">
             Get Started
-          </button>
+          </Link>
         </div>
       </div>
     </header>
